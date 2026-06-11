@@ -1,4 +1,4 @@
-# Leanring ThreeJS 
+# Learning ThreeJS 
 
 ## 1. Core Working Model of ThreeJS 
 * **Scene** : the room/world that holds everything 
